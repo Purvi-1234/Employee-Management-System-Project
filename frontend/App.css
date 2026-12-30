@@ -1,0 +1,201 @@
+/* Global styles */
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(to right, #ece9e6, #ffffff);
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+}
+
+/* Heading styles */
+h1 {
+  margin-top: 20px;
+  color: #222;
+  font-size: 30px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+
+label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 600;
+  color: #555;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="number"],
+input[type="file"] {
+  width: 100%;
+  padding: 12px;
+  /* margin-bottom: 14px; */
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  box-sizing: border-box;
+  font-size: 14px;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+input:focus {
+  border-color: #4CAF50;
+  box-shadow: 0px 0px 8px rgba(76, 175, 80, 0.3);
+  outline: none;
+}
+
+/* Submit button */
+button[type="submit"] {
+  background: linear-gradient(to right, #4CAF50, #2E7D32);
+  color: white;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  width: 100%;
+  font-size: 16px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+button[type="submit"]:hover {
+  background: linear-gradient(to right, #45a049, #1B5E20);
+  transform: scale(1.06);
+}
+
+/* Employee table styles */
+table {
+  width: 85%;
+  margin-top: 20px;
+  border-collapse: collapse;
+  text-align: left;
+  background: white;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.12);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+table th, table td {
+  padding: 14px;
+  border: 1px solid #ddd;
+}
+
+table th {
+  /* background: linear-gradient(to right, #4CAF50, #2E7D32); */
+  background: linear-gradient(to right, navy, navy);
+  color: white;
+  font-size: 16px;
+  text-transform: uppercase;
+}
+
+table td {
+  background-color: #fff;
+}
+
+table tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+/* General buttons */
+button {
+  background: linear-gradient(to right, #007BFF, #0056b3);
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  margin: 6px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background: linear-gradient(to right, #0056b3, #003f88);
+  transform: scale(1.06);
+}
+
+button:disabled {
+  background: #ccc;
+  cursor: not-allowed;
+}
+
+/* Profile images */
+img {
+  border-radius: 50%;
+  width: 55px;
+  height: 55px;
+  border: 3px solid #4CAF50;
+  transition: transform 0.3s ease;
+}
+
+img:hover {
+  transform: scale(1.1);
+}
+
+/* Form overlay (popup) */
+.form-overlay {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: white;
+  padding: 25px;
+  box-shadow: 0px 0px 15px rgba(0, 0, 0, 0.2);
+  z-index: 1000;
+  border-radius: 12px;
+  width: 370px;
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translate(-50%, -55%);
+  }
+  to {
+    opacity: 1;
+    transform: translate(-50%, -50%);
+  }
+}
+
+/* Edit and Delete buttons */
+.edit-btn, .delete-btn {
+  margin: 5px;
+  padding: 10px 16px;
+  font-size: 14px;
+  cursor: pointer;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.edit-btn {
+  background: linear-gradient(to right, #fbbc05, #e89e02);
+  color: black;
+}
+
+.delete-btn {
+  background: linear-gradient(to right, #ea4335, #d32f2f);
+  color: white;
+}
+
+.edit-btn:hover {
+  background: linear-gradient(to right, #e89e02, #d89a00);
+  transform: scale(1.06);
+}
+
+.delete-btn:hover {
+  background: linear-gradient(to right, #d32f2f, #b71c1c);
+  transform: scale(1.06);
+}
+
+
+
+
