@@ -1,0 +1,62 @@
+/* Sidebar */
+.sidebar {
+  width: 200px; /* Fixed width */
+  height: 100vh;
+  background: linear-gradient(135deg, #003366, #005b99); /* Deep Blue Gradient */
+  color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 20px;
+  position: fixed;
+  left: 0;
+  top: 0;
+  box-shadow: 4px 0 10px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease-in-out;
+}
+
+/* Sidebar Heading */
+.sidebar h2 {
+  font-size: 22px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  margin-bottom: 15px;
+}
+
+/* Sidebar Navigation */
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+  width: 100%;
+}
+
+.sidebar ul li {
+  width: 100%;
+}
+
+/* Sidebar Links */
+.sidebar ul li a {
+  text-decoration: none;
+  color: white;
+  font-size: 18px;
+  padding: 12px 20px;
+  display: flex;
+  align-items: center;
+  width: 100%; /* Ensures full-width inside sidebar */
+  transition: background 0.2s ease-in-out;
+}
+
+/* Fix: Subtle Hover Effect (No Expansion) */
+.sidebar ul li a:hover,
+.sidebar ul li a.active {
+  background: rgba(255, 255, 255, 0.1); /* Very subtle highlight */
+  box-shadow: none; /* No expansion effect */
+}
+
+/* Main Content Alignment */
+.main-content {
+  margin-left: 200px; /* Sidebar width remains unchanged */
+  padding: 20px;
+  flex: 1;
+  transition: all 0.3s ease-in-out;
+}

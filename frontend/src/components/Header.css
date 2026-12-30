@@ -1,0 +1,37 @@
+/* Header */
+.header {
+    background: linear-gradient(135deg, #007bff, #0056b3); /* Smooth gradient */
+    color: white;
+    padding: 10px;
+    text-align: center;
+    font-size: 1.5rem;
+    font-weight: bold;
+    width: 100%; /* Full width to cover sidebar */
+    position: fixed;
+    top: 0;
+    left: 0; /* Start from the left edge */
+    height: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1100; /* Higher than sidebar */
+    box-shadow: 0px 2px 8px rgba(0, 0, 0, 0.1);
+    border-bottom: 2px solid rgba(255, 255, 255, 0.2);
+    letter-spacing: 0.5px;
+    transition: all 0.3s ease-in-out;
+}
+
+/* Hover effect */
+.header:hover {
+    box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.15);
+    transform: translateY(-1px);
+}
+
+/* Adjust main content to start below the header */
+.main-content {
+    margin-left: 200px; /* Sidebar width */
+    margin-top: 60px; /* Prevent content from going under the header */
+    padding: 20px;
+    flex: 1;
+    transition: all 0.3s ease-in-out;
+}
