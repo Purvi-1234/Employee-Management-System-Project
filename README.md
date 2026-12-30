@@ -36,7 +36,6 @@ Employee-Management-System-Project/
 │
 ├── README.md
 └── package.json
-```
 
 ## Features
 
