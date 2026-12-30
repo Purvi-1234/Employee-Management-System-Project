@@ -20,23 +20,14 @@ A full-stack Employee Management System developed using React.js, Node.js, and E
 ## Project Structure
 
 
-Employee-Management-System-Project/
-│
-├── backend/
-│   ├── middleware/
-│   ├── models/
-│   ├── routes/
-│   ├── index.js
-│   ├── package.json
-│   └── package-lock.json
-│
-├── frontend/
-│   ├── public/
-│   └── src/
-│
-├── README.md
-└── package.json
+## Project Structure
 
+The project is organized into two main folders:
+
+- **backend/** – Contains server-side code, middleware, models, and routes.
+- **frontend/** – Contains the React application, public assets, and source code.
+
+The repository also includes the project README and package configuration files.
 ## Features
 
 - Employee management interface
